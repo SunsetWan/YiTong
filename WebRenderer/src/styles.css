@@ -1,6 +1,8 @@
 :root {
   color-scheme: light dark;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   --page-background-light: linear-gradient(180deg, #f5f4ee 0%, #ece6d8 100%);
   --page-background-dark: linear-gradient(180deg, #141414 0%, #1f1f1f 100%);
   --page-text-light: #1d1d1f;
